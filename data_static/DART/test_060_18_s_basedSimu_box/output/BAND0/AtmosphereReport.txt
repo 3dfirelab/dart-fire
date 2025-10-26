@@ -1,0 +1,38 @@
+
+ *   ATMOSPHERE IRRADIANCE       *  
+
+ - Total incident energy  : 2.46433e+06 [W/µm] ; total surface [m2] : 295936
+ - Iteration number 	Intercepted energy (to be scattered)[W/µm]	Absorbed energy [W/µm]	Energy reached TOA	Energy reached BOA	Total absorbed energy in previous iterations	Sum of all (should be equal to the total incident energy)
+	0	3415.44	0	707.466	2707.98	0	6830.89
+	1	90.9383	1030.28	2411.73	3297.94	0	6830.89
+	2	0.911047	9.7124	2468.44	3320.31	1030.28	6829.65
+	3	0.00883411	0.0942059	2469.04	3320.49	1039.99	6829.63
+
+ *   ATMOSPHERE TRANSFER FUNCTIONS       *  
+
+ - Total incident energy per direction (default value; no unit) : 2048
+ - Average energy directly reached TOA per direction: 1316.1
+ - Average energy remains for diffusion and absorption: 731.9
+
+	 *   Diffusion Process *  
+
+	 - Iteration number 	Intercepted energy (to be scattered)	Absorbed energy	Energy reached TOA	Energy reached BOA	Total absorbed energy in previous iterations	Sum of all	(mean on upwarding directions) [no unit]
+		0			96.6776			635.223			0			0			0			731.9
+		1			1.56833			12.0942			58.6598			23.2012			635.223			730.746
+		2			0.0187648			0.171484			59.6672			23.5402			647.317			730.715
+
+  *  ATMOSPHERE IRRADIANCE INFORMATION   *  
+
+ - Before atmopheric backscattering :  
+   SKYL =  1.00000000000000000000e+02%
+  Edir: 0.00000000000000000000e+00 ; Ediff: 1.12203061569378231832e-02 ; Ecoupl: 0.000000% ;   Etotal: 1.12203061569378231832e-02 [W/m2/µm]
+  Edir: 0.00000000000000000000e+00% ; Ediff: 1.00000000000000000000e+02% ; Ecoupl: 0.00% ; 
+
+- After a single atmosphere backscattering
+
+   SKYL =  1.00000000000000000000e+02%
+  Edir: 0.00000000000000000000e+00 ; Ediff: 1.12203061569378231832e-02 ; Ecoupl: 2.32480987349841489828e-08 ; Etotal: 1.12203294050365574852e-02	 [W/m2/µm]
+  Edir: 0.00000000000000000000e+00% ; Ediff: 9.99997928037770122955e+01% ; Ecoupl: 2.07196222996346173960e-04%
+  Earth hemispheric albedo (q): 1.72447446253223205304e+02
+  Atmospherical albedo (s): 0.00000000000000000000e+00
+

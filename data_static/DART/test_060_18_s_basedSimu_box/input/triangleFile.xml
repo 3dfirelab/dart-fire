@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<DartFile version="5.5.3">
+    <TriangleFile>
+        <Object forcedLAI_Surface_Value="0.0" forcedLAI="0" height="6.0">
+            <Transformation M23_zPos="0.0" M13_yPos="272.0" M03_xPos="272.0" M22="3.0" M21="0.0" M20="0.0" M12="0.0" M11="271.0" M10="0.0" M02="0.0" M01="0.0" M00="271.0"/>
+            <TriangleList forcedLAI_Surface_Value="0.0" forcedLAI="0" ALASegmentation="0" LeafPF="0" IsLAICalc="0" doubleFace="1" name="Object.Cube.004_Cube.005_Face2" type="103">
+                <OpticalPropertyLink indexFctPhase="3" type="0"/>
+                <BackFaceOpticalPropertyLink indexFctPhase="2" type="0"/>
+                <ThermalPropertyLink indexIntervalle="2"/>
+                <BackFaceThermalPropertyLink indexIntervalle="2"/>
+                <TRIFileReference fileName="triangle0.tri"/>
+            </TriangleList>
+            <TriangleList forcedLAI_Surface_Value="0.0" forcedLAI="0" ALASegmentation="0" LeafPF="0" IsLAICalc="0" doubleFace="1" name="Object.Cube.002_Cube.003_Face1" type="103">
+                <OpticalPropertyLink indexFctPhase="3" type="0"/>
+                <BackFaceOpticalPropertyLink indexFctPhase="2" type="0"/>
+                <ThermalPropertyLink indexIntervalle="2"/>
+                <BackFaceThermalPropertyLink indexIntervalle="2"/>
+                <TRIFileReference fileName="triangle1.tri"/>
+            </TriangleList>
+            <TriangleList forcedLAI_Surface_Value="0.0" forcedLAI="0" ALASegmentation="0" LeafPF="0" IsLAICalc="0" doubleFace="1" name="Object.Cube.003_Cube.004_Face5" type="103">
+                <OpticalPropertyLink indexFctPhase="3" type="0"/>
+                <BackFaceOpticalPropertyLink indexFctPhase="2" type="0"/>
+                <ThermalPropertyLink indexIntervalle="2"/>
+                <BackFaceThermalPropertyLink indexIntervalle="2"/>
+                <TRIFileReference fileName="triangle2.tri"/>
+            </TriangleList>
+            <TriangleList forcedLAI_Surface_Value="0.0" forcedLAI="0" ALASegmentation="0" LeafPF="0" IsLAICalc="0" doubleFace="1" name="Object.Cube.005_Cube.006_Face4" type="103">
+                <OpticalPropertyLink indexFctPhase="3" type="0"/>
+                <BackFaceOpticalPropertyLink indexFctPhase="2" type="0"/>
+                <ThermalPropertyLink indexIntervalle="2"/>
+                <BackFaceThermalPropertyLink indexIntervalle="2"/>
+                <TRIFileReference fileName="triangle3.tri"/>
+            </TriangleList>
+            <TriangleList forcedLAI_Surface_Value="0.0" forcedLAI="0" ALASegmentation="0" LeafPF="0" IsLAICalc="0" doubleFace="1" name="Object.Cube.001_Cube.002_Face3" type="103">
+                <OpticalPropertyLink indexFctPhase="3" type="0"/>
+                <BackFaceOpticalPropertyLink indexFctPhase="2" type="0"/>
+                <ThermalPropertyLink indexIntervalle="2"/>
+                <BackFaceThermalPropertyLink indexIntervalle="2"/>
+                <TRIFileReference fileName="triangle4.tri"/>
+            </TriangleList>
+        </Object>
+    </TriangleFile>
+</DartFile>

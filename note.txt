@@ -1,0 +1,33 @@
+get_resolution_from_camera_location: check center3D, it does not seem to be the center of the plot but rather all cf location
+
+soot profile: need to find a way to normalize the profile, or may be we can avoid the normalization, and express profile from value at ground level...
+For now sootProfile is still based on the old version
+
+check in rose172 why the mass is burnt ahead of the fire front location
+
+****DONEmove DART template in the static directory. need to upload it from kings
+
+test the dead fire flag on rose172
+
+****They are lost. I added clip on Tveg now in uptodate version. I think It was the only change.  check version on kro. might have lost modi on temperature clip
+
+
+_________________________________________________
+
+Simulation Skukuza 6 with airborne image
+Change resolution
+change angle
+change Tree
+
+run with soot/veg/grd 
+
+Simulation Skukuza 6 with Satellite
+Change resolution
+change angle
+change Tree
+
+
+Simulation fireflux with aerosols
+add phase fct for aerosols
+
+

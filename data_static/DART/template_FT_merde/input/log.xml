@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DartParameterExceptions>
+    <DartParameterException>
+        <Origin>
+            <Name>Phase.DartInputParameters.SpectralDomainTir.TemperatureFile.temperatureFileName</Name>
+            <Label>Temperature file's name</Label>
+            <Description>Name of the text file that contains temperatures of all cells of the scene</Description>
+        </Origin>
+        <Message>
+            <OriginMessage>The file ' temperatures.txt ' doesn't exist !</OriginMessage>
+        </Message>
+    </DartParameterException>
+</DartParameterExceptions>

@@ -1,0 +1,51 @@
+
+* Number of cells (X, Y, Z)  ______________________ * 272 272 31
+* Size of elementary cells (X, Y, Z, meters) ______ * 2.000000 2.000000 0.200000
+* Scene size (X, Y, Z, meters) ____________________ * 544.000000 544.000000 6.200000
+* Upward Sun direction (theta, phi, deg) __________ * 30.000000 225.000000
+* Number of directions ____________________________ * 101
+* Theta max of simulated images ___________________ * 25.000000
+* Number of simulated images ______________________ * 8
+* Gauss-Siedel acceleration _______________________ * 0
+* Specular effects ________________________________ * 0
+* Energy threshold ________________________________ * 0.000000
+* Scene albedo threshold __________________________ * 0.000000
+* Iteration's maximum number ______________________ * 5
+* Number of emission points per illuminating cell _ * 0
+* Number of emission points per cell for scattering * 6
+* Number of subfaces ______________________________ * 4
+* Atmosphere type (number) ________________________ * 1                                                      * DART Atmosphere total radiative tranfer simulation *
+
+* Spectral band	lambda min	Lambda max (micron)	Mode *
+	0	3.890000	3.910000	T
+
+* Corrected sensor height (km) _________________________________ * 1.6722
+* Altitude of the top of the fictive layers (BA, MA, HA, km) ___ * 0.00620001 1.6722 100.005
+* Number of layers (BA, MA, HA) ________________________________ * 31 1 1
+* Number of MA horizontal cells (X, Y) _________________________ * 1 1
+
+* Irradiance [W/m2/micron] and SKYL per spectral band (before backscattering) *
+	* TOA (direct: sun direction)	* 8.327233	
+	* BOA direct (sun direction) 	* 0.000000	
+	* BOA diffuse                  	* 0.011220	
+	* BOA Total                    	* 0.011220	
+	* Total back-scattered to TOA  	* 0.008343	
+	* Absorption                   	* 0.003515	
+	* SKYL                         	* 100.000000	
+
+	* Sensor direct                    	* 0.000000	
+	* Sensor diffuse               	* 0.002442	
+	* Sensor Total                 	* 0.002442	
+
+Level	Iteration	Scene albedo/temperature and exitance (W/m2/micron) (per spectral band) * 
+  BOA	 1 	172.447446	0.000212
+     	 2 	172.447446	0.000212
+	 iterX 	172.447446	0.000212
+	COUPL	171.570719	0.000190
+SENSOR		209.347687	0.009216
+  TOA 		208.173831	0.008345
+
+* band 0: lost energy [W/m2(scene)/micron] * 0.000000
+* band 0: energy that has gone underground [W/m2(scene)/micron] * 0.000016
+
+* Processing time (hours, minutes, seconds)  * 0 5 32

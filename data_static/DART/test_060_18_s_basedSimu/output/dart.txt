@@ -1,0 +1,38 @@
+
+* Number of cells (X, Y, Z)  ______________________ * 272 272 15
+* Size of elementary cells (X, Y, Z, meters) ______ * 2.000000 2.000000 0.200000
+* Scene size (X, Y, Z, meters) ____________________ * 544.000000 544.000000 3.000000
+* Upward Sun direction (theta, phi, deg) __________ * 30.000000 225.000000
+* Number of directions ____________________________ * 101
+* Theta max of simulated images ___________________ * 25.000000
+* Number of simulated images ______________________ * 8
+* Gauss-Siedel acceleration _______________________ * 0
+* Specular effects ________________________________ * 0
+* Energy threshold ________________________________ * 0.000000
+* Scene albedo threshold __________________________ * 0.000000
+* Iteration's maximum number ______________________ * 5
+* Number of emission points per illuminating cell _ * 0
+* Number of emission points per cell for scattering * 6
+* Number of subfaces ______________________________ * 4
+* Atmosphere type (number) ________________________ * 1                                                      * DART Atmosphere total radiative tranfer simulation *
+
+* Spectral band	lambda min	Lambda max (micron)	Mode *
+	0	3.890000	3.910000	T
+
+* Corrected sensor height (km) _________________________________ * 1.669
+* Altitude of the top of the fictive layers (BA, MA, HA, km) ___ * 0.00300001 1.669 100.002
+* Number of layers (BA, MA, HA) ________________________________ * 15 1 1
+* Number of MA horizontal cells (X, Y) _________________________ * 1 1
+
+* Irradiance [W/m2/micron] and SKYL per spectral band (before backscattering) *
+	* TOA (direct: sun direction)	* 8.327233	
+	* BOA direct (sun direction) 	* 0.000000	
+	* BOA diffuse                  	* 0.011230	
+	* BOA Total                    	* 0.011230	
+	* Total back-scattered to TOA  	* 0.008349	
+	* Absorption                   	* 0.003518	
+	* SKYL                         	* 100.000000	
+
+	* Sensor direct                    	* 0.000000	
+	* Sensor diffuse               	* 0.002443	
+	* Sensor Total                 	* 0.002443	

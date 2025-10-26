@@ -1,0 +1,149 @@
+############################################
+# new file request
+############################################
+cd /scratch/ms/gb/brx/
+
+ectrans_name=
+
+dirname=
+
+run_analysis=
+run_tcwv=
+
+mytime=
+mydate=
+mydate_tcwv=
+
+step_tcwv=
+
+gribfile='ecmwf_'${mydate}'_'${mytime}'.grib'
+gribfiletcwv='ecmwf_tcwv_'${mydate_tcwv}'.grib'
+
+gribllfile='temp'
+gribllfiletcwv='temp_tcwv'
+
+ncfile='ecmwf_'${mydate}'_'${mytime}'.nc'
+ncfiletcwv='ecmwf_tcwv_'${mydate_tcwv}'.nc'
+
+md5file='md5_'${mydate}'_'${mytime}'.txt'
+md5filetcwv='md5_tcwv_'${mydate_tcwv}'.txt'
+
+if [ ! -d $dirname ]
+then
+mkdir $dirname
+fi
+cd $dirname
+
+
+##########
+#Analysis
+##########
+
+if $run_analysis
+then
+# Run the MARS retrieval
+mars << EOF_req
+retrieve,
+time=$mytime,
+date=$mydate,
+stream=oper,
+levtype=ml,
+expver=1,
+type=an,
+class=od,
+param=129.128/130.128/131.128/132.128/133.128/152.128,
+levelist=all,
+target=$gribfile
+EOF_req
+
+if [ $? != 0 ]                          # Check MARS exit code.  
+then
+    echo " The MARS request failed."
+    exit 1
+fi
+# interpolation on Lat Long grid
+mars <<EOF
+read,
+source=$gribfile,
+target=$gribllfile,
+grid=1/1,
+repres=LL
+EOF
+# conversion to netcdf
+#mars -N << EOF
+#mars2netcdf, 
+#source=$gribllfile,
+#target=$ncfile,
+#ignore=TYPE/STEP
+#EOF
+grib_to_netcdf -I type,step -o $ncfile $gribllfile
+#delete file
+rm $gribfile $gribllfile
+# create the md5 code
+md5sum $ncfile > $md5file
+# upload the netcdf file on KCL FTP
+ectrans -remote $ectrans_name@genericFtp \
+        -source $md5file -verbose -onfailure
+ectrans -remote $ectrans_name@genericFtp \
+        -source $ncfile -verbose -onfailure
+
+#Remove file on ECWF
+rm $md5file $ncfile
+fi
+
+if $run_tcwv
+then
+##########
+#TCWV
+##########
+mars << EOF_req
+retrieve,
+date=$mydate_tcwv,
+time=00:00:00,
+stream=oper,
+step=$step_tcwv,
+levtype=sfc,
+expver=1,
+class=od,
+type=fc,
+param=137.128,
+target=$gribfiletcwv
+EOF_req
+
+if [ $? != 0 ]  # Check MARS exit code.  
+then
+    echo " The MARS request failed."
+    exit 1
+fi
+# interpolation on Lat Long grid
+mars <<EOF
+read,
+source=$gribfiletcwv,
+target=$gribllfiletcwv,
+grid=1/1,
+repres=LL
+EOF
+# conversion to netcdf
+#mars -N << EOF
+#mars2netcdf, 
+#source=$gribllfiletcwv,
+#target=$ncfiletcwv,
+#ignore=TYPE/STEP
+#EOF
+grib_to_netcdf -I type,step -o $ncfiletcwv $gribllfiletcwv
+#delete file
+rm $gribfiletcwv $gribllfiletcwv
+# create the md5 code
+md5sum $ncfiletcwv > $md5filetcwv
+# upload the netcdf file on KCL FTP
+ectrans -remote $ectrans_name@genericFtp \
+        -source $md5filetcwv -verbose -onfailure
+ectrans -remote $ectrans_name@genericFtp \
+        -source $ncfiletcwv -verbose -onfailure
+#Remove file on ECWF
+rm $md5filetcwv $ncfiletcwv
+fi
+
+#delete local directory
+cd /scratch/ms/gb/brx/
+rmdir $dirname

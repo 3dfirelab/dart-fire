@@ -1,0 +1,109 @@
+* Already processed by Phase	* 1
+* Without/with database 	* 1
+* Database file name		*  dart_atmosphere.db
+* Type of model gas 		*  USSTD76
+* Type of model gas cumulative		*  USSTD76
+* Type of model gas parameters		*  USSTD76
+* Type of model gas temperature 		*  USSTD76
+* Type of model aerosols		*  RURALV23
+* Type of model aerosols cumulative		*  RURALV23
+* Type of model hg parameters		*  RURALV23
+* Precipitable water amount ckeckbox		*  0
+* Aerosol Distribution (0:exp; 1:profile) 	* 1
+* Height of sensor (m)		* 3000
+* Gas Scale Factor (scattering) * 9259.4
+* H20 Scale Factor		* 2827
+* CO2 Scale Factor		* 9320.7
+* CO  Scale Factor		* 7013.5
+* CH4 Scale Factor		* 9097
+* N2O Scale Factor		* 9051.8
+* O2  Scale Factor		* 9326.2
+* N2  Scale Factor		* 5213.1
+* g1 [0 1]			* 0.8101724601
+* g2 [0 1]			* 0
+* a [0 1]			* 1
+* Spectral sampling 		* 3.9
+* Total aerosols optical depth	* 0.0252153
+* Aerosol albedo		* 0.86747
+* Gas transmittance (scattering)* 1
+* H2O Transmittance (absorption)* 0.9821199197
+* CO2 Transmittance (absorption)* 0.9991475607
+* CO  Transmittance (absorption)* 1
+* CH4 Transmittance (absorption)* 0.9915750483
+* N2O Transmittance (absorption)* 0.9103973452
+* O2  Transmittance (absorption)* 1
+* N2  Transmittance (absorption)* 0.9725101426
+* O3  Transmittance (absorption)* 1
+* Other gas Transmittance (abs.)* 1
+* Eq. gas Transmittance (abs. UpandDown) * 0.7493963296
+* Ozone and other gaz distribution (nb layers)* 36
+0 0.00733006 0.0986724 0.486545
+1 0.00733006 0.0887424 0.305168
+2 0.00733006 0.0774972 0.19123
+3 0.00677739 0.0651129 0.106547
+4 0.00625382 0.0540198 0.0569688
+5 0.00625382 0.0454552 0.0286692
+6 0.00610838 0.0390917 0.0237421
+7 0.00666104 0.0340016 0.0191846
+8 0.00706827 0.0297578 0.0103776
+9 0.00962797 0.0259475 0.0056045
+10 0.0122168 0.0229406 0.00351051
+11 0.0176561 0.0204925 0.00246044
+12 0.0217284 0.0180256 0.00197389
+13 0.0230664 0.0160254 0.00159205
+14 0.0258006 0.0146135 0.00136109
+15 0.0285058 0.0143488 0.00121636
+16 0.032578 0.0154708 0.00117633
+17 0.0381047 0.0186642 0.00130874
+18 0.0433404 0.0221896 0.00160129
+19 0.0474127 0.0256997 0.00178913
+20 0.0514849 0.0278352 0.00181376
+21 0.0514849 0.0281468 0.00154586
+22 0.0529393 0.0273319 0.00129335
+23 0.0514849 0.0255804 0.00092382
+24 0.048867 0.0236204 0.00060972
+25 0.0462492 0.0215896 0.0004034
+30 0.0271678 0.0118077 0.00010224
+35 0.0149219 0.00643515 1.324e-05
+40 0.00657378 0.00286685 5.14e-06
+45 0.00232409 0.00115735 2.46e-06
+50 0.00071555 0.00050367 1.29e-06
+55 0.00023008 0.00027093 6.8e-07
+60 7.679e-05 0.00014689 3.6e-07
+70 5.58e-06 4.428e-05 1e-07
+80 1.24e-06 2.261e-05 2e-08
+100 5e-08 5.38e-05 0
+* Temperatures distribution	* 33
+0 288.2
+1 281.7
+2 275.2
+3 268.7
+4 262.2
+5 255.7
+6 249.2
+7 242.7
+8 236.2
+9 229.7
+10 223.3
+11 216.8
+12 216.7
+13 216.7
+14 216.7
+15 216.7
+16 216.7
+17 216.7
+18 216.7
+19 216.7
+20 216.7
+21 217.6
+22 218.6
+23 219.6
+24 220.6
+25 221.6
+30 226.5
+35 236.5
+40 250.4
+45 264.2
+50 270.7
+70 219.6
+100 195.1

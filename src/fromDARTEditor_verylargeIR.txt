@@ -1,0 +1,1500 @@
+                <SpectralIntervalsProperties bandNumber="0"
+                    deltaLambda="0.04" meanLambda="2.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="1"
+                    deltaLambda="0.04" meanLambda="2.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="2"
+                    deltaLambda="0.04" meanLambda="2.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="3"
+                    deltaLambda="0.04" meanLambda="2.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="4"
+                    deltaLambda="0.04" meanLambda="2.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="5"
+                    deltaLambda="0.04" meanLambda="2.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="6"
+                    deltaLambda="0.04" meanLambda="2.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="7"
+                    deltaLambda="0.04" meanLambda="2.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="8"
+                    deltaLambda="0.04" meanLambda="2.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="9"
+                    deltaLambda="0.04" meanLambda="2.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="10"
+                    deltaLambda="0.04" meanLambda="2.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="11"
+                    deltaLambda="0.04" meanLambda="2.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="12"
+                    deltaLambda="0.04" meanLambda="2.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="13"
+                    deltaLambda="0.04" meanLambda="2.54" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="14"
+                    deltaLambda="0.04" meanLambda="2.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="15"
+                    deltaLambda="0.04" meanLambda="2.62" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="16"
+                    deltaLambda="0.04" meanLambda="2.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="17"
+                    deltaLambda="0.04" meanLambda="2.7" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="18"
+                    deltaLambda="0.04" meanLambda="2.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="19"
+                    deltaLambda="0.04" meanLambda="2.7800000000000002" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="20"
+                    deltaLambda="0.04" meanLambda="2.8200000000000003" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="21"
+                    deltaLambda="0.04" meanLambda="2.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="22"
+                    deltaLambda="0.04" meanLambda="2.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="23"
+                    deltaLambda="0.04" meanLambda="2.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="24"
+                    deltaLambda="0.04" meanLambda="2.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="25"
+                    deltaLambda="0.04" meanLambda="3.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="26"
+                    deltaLambda="0.04" meanLambda="3.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="27"
+                    deltaLambda="0.04" meanLambda="3.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="28"
+                    deltaLambda="0.04" meanLambda="3.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="29"
+                    deltaLambda="0.04" meanLambda="3.1799999999999997" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="30"
+                    deltaLambda="0.04" meanLambda="3.2199999999999998" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="31"
+                    deltaLambda="0.04" meanLambda="3.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="32"
+                    deltaLambda="0.04" meanLambda="3.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="33"
+                    deltaLambda="0.04" meanLambda="3.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="34"
+                    deltaLambda="0.04" meanLambda="3.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="35"
+                    deltaLambda="0.04" meanLambda="3.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="36"
+                    deltaLambda="0.04" meanLambda="3.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="37"
+                    deltaLambda="0.04" meanLambda="3.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="38"
+                    deltaLambda="0.04" meanLambda="3.54" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="39"
+                    deltaLambda="0.04" meanLambda="3.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="40"
+                    deltaLambda="0.04" meanLambda="3.62" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="41"
+                    deltaLambda="0.04" meanLambda="3.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="42"
+                    deltaLambda="0.04" meanLambda="3.7" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="43"
+                    deltaLambda="0.04" meanLambda="3.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="44"
+                    deltaLambda="0.04" meanLambda="3.7800000000000002" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="45"
+                    deltaLambda="0.04" meanLambda="3.8200000000000003" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="46"
+                    deltaLambda="0.04" meanLambda="3.8600000000000003" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="47"
+                    deltaLambda="0.04" meanLambda="3.9000000000000004" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="48"
+                    deltaLambda="0.04" meanLambda="3.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="49"
+                    deltaLambda="0.04" meanLambda="3.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="50"
+                    deltaLambda="0.04" meanLambda="4.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="51"
+                    deltaLambda="0.04" meanLambda="4.0600000000000005" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="52"
+                    deltaLambda="0.04" meanLambda="4.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="53"
+                    deltaLambda="0.04" meanLambda="4.140000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="54"
+                    deltaLambda="0.04" meanLambda="4.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="55"
+                    deltaLambda="0.04" meanLambda="4.220000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="56"
+                    deltaLambda="0.04" meanLambda="4.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="57"
+                    deltaLambda="0.04" meanLambda="4.300000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="58"
+                    deltaLambda="0.04" meanLambda="4.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="59"
+                    deltaLambda="0.04" meanLambda="4.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="60"
+                    deltaLambda="0.04" meanLambda="4.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="61"
+                    deltaLambda="0.04" meanLambda="4.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="62"
+                    deltaLambda="0.04" meanLambda="4.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="63"
+                    deltaLambda="0.04" meanLambda="4.54" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="64"
+                    deltaLambda="0.04" meanLambda="4.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="65"
+                    deltaLambda="0.04" meanLambda="4.62" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="66"
+                    deltaLambda="0.04" meanLambda="4.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="67"
+                    deltaLambda="0.04" meanLambda="4.7" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="68"
+                    deltaLambda="0.04" meanLambda="4.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="69"
+                    deltaLambda="0.04" meanLambda="4.78" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="70"
+                    deltaLambda="0.04" meanLambda="4.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="71"
+                    deltaLambda="0.04" meanLambda="4.859999999999999" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="72"
+                    deltaLambda="0.04" meanLambda="4.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="73"
+                    deltaLambda="0.04" meanLambda="4.9399999999999995" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="74"
+                    deltaLambda="0.04" meanLambda="4.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="75"
+                    deltaLambda="0.04" meanLambda="5.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="76"
+                    deltaLambda="0.04" meanLambda="5.0600000000000005" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="77"
+                    deltaLambda="0.04" meanLambda="5.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="78"
+                    deltaLambda="0.04" meanLambda="5.140000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="79"
+                    deltaLambda="0.04" meanLambda="5.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="80"
+                    deltaLambda="0.04" meanLambda="5.220000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="81"
+                    deltaLambda="0.04" meanLambda="5.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="82"
+                    deltaLambda="0.04" meanLambda="5.300000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="83"
+                    deltaLambda="0.04" meanLambda="5.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="84"
+                    deltaLambda="0.04" meanLambda="5.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="85"
+                    deltaLambda="0.04" meanLambda="5.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="86"
+                    deltaLambda="0.04" meanLambda="5.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="87"
+                    deltaLambda="0.04" meanLambda="5.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="88"
+                    deltaLambda="0.04" meanLambda="5.54" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="89"
+                    deltaLambda="0.04" meanLambda="5.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="90"
+                    deltaLambda="0.04" meanLambda="5.62" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="91"
+                    deltaLambda="0.04" meanLambda="5.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="92"
+                    deltaLambda="0.04" meanLambda="5.7" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="93"
+                    deltaLambda="0.04" meanLambda="5.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="94"
+                    deltaLambda="0.04" meanLambda="5.78" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="95"
+                    deltaLambda="0.04" meanLambda="5.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="96"
+                    deltaLambda="0.04" meanLambda="5.859999999999999" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="97"
+                    deltaLambda="0.04" meanLambda="5.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="98"
+                    deltaLambda="0.04" meanLambda="5.9399999999999995" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="99"
+                    deltaLambda="0.04" meanLambda="5.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="100"
+                    deltaLambda="0.04" meanLambda="6.0200000000000005" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="101"
+                    deltaLambda="0.04" meanLambda="6.0600000000000005" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="102"
+                    deltaLambda="0.04" meanLambda="6.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="103"
+                    deltaLambda="0.04" meanLambda="6.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="104"
+                    deltaLambda="0.04" meanLambda="6.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="105"
+                    deltaLambda="0.04" meanLambda="6.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="106"
+                    deltaLambda="0.04" meanLambda="6.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="107"
+                    deltaLambda="0.04" meanLambda="6.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="108"
+                    deltaLambda="0.04" meanLambda="6.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="109"
+                    deltaLambda="0.04" meanLambda="6.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="110"
+                    deltaLambda="0.04" meanLambda="6.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="111"
+                    deltaLambda="0.04" meanLambda="6.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="112"
+                    deltaLambda="0.04" meanLambda="6.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="113"
+                    deltaLambda="0.04" meanLambda="6.54" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="114"
+                    deltaLambda="0.04" meanLambda="6.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="115"
+                    deltaLambda="0.04" meanLambda="6.62" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="116"
+                    deltaLambda="0.04" meanLambda="6.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="117"
+                    deltaLambda="0.04" meanLambda="6.7" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="118"
+                    deltaLambda="0.04" meanLambda="6.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="119"
+                    deltaLambda="0.04" meanLambda="6.78" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="120"
+                    deltaLambda="0.04" meanLambda="6.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="121"
+                    deltaLambda="0.04" meanLambda="6.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="122"
+                    deltaLambda="0.04" meanLambda="6.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="123"
+                    deltaLambda="0.04" meanLambda="6.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="124"
+                    deltaLambda="0.04" meanLambda="6.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="125"
+                    deltaLambda="0.04" meanLambda="7.0200000000000005" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="126"
+                    deltaLambda="0.04" meanLambda="7.0600000000000005" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="127"
+                    deltaLambda="0.04" meanLambda="7.1000000000000005" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="128"
+                    deltaLambda="0.04" meanLambda="7.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="129"
+                    deltaLambda="0.04" meanLambda="7.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="130"
+                    deltaLambda="0.04" meanLambda="7.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="131"
+                    deltaLambda="0.04" meanLambda="7.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="132"
+                    deltaLambda="0.04" meanLambda="7.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="133"
+                    deltaLambda="0.04" meanLambda="7.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="134"
+                    deltaLambda="0.04" meanLambda="7.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="135"
+                    deltaLambda="0.04" meanLambda="7.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="136"
+                    deltaLambda="0.04" meanLambda="7.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="137"
+                    deltaLambda="0.04" meanLambda="7.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="138"
+                    deltaLambda="0.04" meanLambda="7.54" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="139"
+                    deltaLambda="0.04" meanLambda="7.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="140"
+                    deltaLambda="0.04" meanLambda="7.62" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="141"
+                    deltaLambda="0.04" meanLambda="7.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="142"
+                    deltaLambda="0.04" meanLambda="7.7" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="143"
+                    deltaLambda="0.04" meanLambda="7.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="144"
+                    deltaLambda="0.04" meanLambda="7.78" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="145"
+                    deltaLambda="0.04" meanLambda="7.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="146"
+                    deltaLambda="0.04" meanLambda="7.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="147"
+                    deltaLambda="0.04" meanLambda="7.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="148"
+                    deltaLambda="0.04" meanLambda="7.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="149"
+                    deltaLambda="0.04" meanLambda="7.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="150"
+                    deltaLambda="0.04" meanLambda="8.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="151"
+                    deltaLambda="0.04" meanLambda="8.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="152"
+                    deltaLambda="0.04" meanLambda="8.100000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="153"
+                    deltaLambda="0.04" meanLambda="8.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="154"
+                    deltaLambda="0.04" meanLambda="8.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="155"
+                    deltaLambda="0.04" meanLambda="8.219999999999999" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="156"
+                    deltaLambda="0.04" meanLambda="8.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="157"
+                    deltaLambda="0.04" meanLambda="8.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="158"
+                    deltaLambda="0.04" meanLambda="8.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="159"
+                    deltaLambda="0.04" meanLambda="8.379999999999999" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="160"
+                    deltaLambda="0.04" meanLambda="8.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="161"
+                    deltaLambda="0.04" meanLambda="8.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="162"
+                    deltaLambda="0.04" meanLambda="8.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="163"
+                    deltaLambda="0.04" meanLambda="8.54" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="164"
+                    deltaLambda="0.04" meanLambda="8.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="165"
+                    deltaLambda="0.04" meanLambda="8.620000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="166"
+                    deltaLambda="0.04" meanLambda="8.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="167"
+                    deltaLambda="0.04" meanLambda="8.7" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="168"
+                    deltaLambda="0.04" meanLambda="8.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="169"
+                    deltaLambda="0.04" meanLambda="8.780000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="170"
+                    deltaLambda="0.04" meanLambda="8.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="171"
+                    deltaLambda="0.04" meanLambda="8.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="172"
+                    deltaLambda="0.04" meanLambda="8.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="173"
+                    deltaLambda="0.04" meanLambda="8.940000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="174"
+                    deltaLambda="0.04" meanLambda="8.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="175"
+                    deltaLambda="0.04" meanLambda="9.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="176"
+                    deltaLambda="0.04" meanLambda="9.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="177"
+                    deltaLambda="0.04" meanLambda="9.100000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="178"
+                    deltaLambda="0.04" meanLambda="9.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="179"
+                    deltaLambda="0.04" meanLambda="9.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="180"
+                    deltaLambda="0.04" meanLambda="9.219999999999999" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="181"
+                    deltaLambda="0.04" meanLambda="9.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="182"
+                    deltaLambda="0.04" meanLambda="9.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="183"
+                    deltaLambda="0.04" meanLambda="9.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="184"
+                    deltaLambda="0.04" meanLambda="9.379999999999999" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="185"
+                    deltaLambda="0.04" meanLambda="9.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="186"
+                    deltaLambda="0.04" meanLambda="9.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="187"
+                    deltaLambda="0.04" meanLambda="9.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="188"
+                    deltaLambda="0.04" meanLambda="9.54" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="189"
+                    deltaLambda="0.04" meanLambda="9.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="190"
+                    deltaLambda="0.04" meanLambda="9.620000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="191"
+                    deltaLambda="0.04" meanLambda="9.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="192"
+                    deltaLambda="0.04" meanLambda="9.7" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="193"
+                    deltaLambda="0.04" meanLambda="9.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="194"
+                    deltaLambda="0.04" meanLambda="9.780000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="195"
+                    deltaLambda="0.04" meanLambda="9.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="196"
+                    deltaLambda="0.04" meanLambda="9.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="197"
+                    deltaLambda="0.04" meanLambda="9.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="198"
+                    deltaLambda="0.04" meanLambda="9.940000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="199"
+                    deltaLambda="0.04" meanLambda="9.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="200"
+                    deltaLambda="0.04" meanLambda="10.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="201"
+                    deltaLambda="0.04" meanLambda="10.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="202"
+                    deltaLambda="0.04" meanLambda="10.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="203"
+                    deltaLambda="0.04" meanLambda="10.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="204"
+                    deltaLambda="0.04" meanLambda="10.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="205"
+                    deltaLambda="0.04" meanLambda="10.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="206"
+                    deltaLambda="0.04" meanLambda="10.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="207"
+                    deltaLambda="0.04" meanLambda="10.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="208"
+                    deltaLambda="0.04" meanLambda="10.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="209"
+                    deltaLambda="0.04" meanLambda="10.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="210"
+                    deltaLambda="0.04" meanLambda="10.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="211"
+                    deltaLambda="0.04" meanLambda="10.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="212"
+                    deltaLambda="0.04" meanLambda="10.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="213"
+                    deltaLambda="0.04" meanLambda="10.540000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="214"
+                    deltaLambda="0.04" meanLambda="10.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="215"
+                    deltaLambda="0.04" meanLambda="10.620000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="216"
+                    deltaLambda="0.04" meanLambda="10.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="217"
+                    deltaLambda="0.04" meanLambda="10.700000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="218"
+                    deltaLambda="0.04" meanLambda="10.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="219"
+                    deltaLambda="0.04" meanLambda="10.78" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="220"
+                    deltaLambda="0.04" meanLambda="10.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="221"
+                    deltaLambda="0.04" meanLambda="10.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="222"
+                    deltaLambda="0.04" meanLambda="10.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="223"
+                    deltaLambda="0.04" meanLambda="10.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="224"
+                    deltaLambda="0.04" meanLambda="10.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="225"
+                    deltaLambda="0.04" meanLambda="11.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="226"
+                    deltaLambda="0.04" meanLambda="11.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="227"
+                    deltaLambda="0.04" meanLambda="11.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="228"
+                    deltaLambda="0.04" meanLambda="11.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="229"
+                    deltaLambda="0.04" meanLambda="11.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="230"
+                    deltaLambda="0.04" meanLambda="11.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="231"
+                    deltaLambda="0.04" meanLambda="11.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="232"
+                    deltaLambda="0.04" meanLambda="11.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="233"
+                    deltaLambda="0.04" meanLambda="11.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="234"
+                    deltaLambda="0.04" meanLambda="11.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="235"
+                    deltaLambda="0.04" meanLambda="11.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="236"
+                    deltaLambda="0.04" meanLambda="11.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="237"
+                    deltaLambda="0.04" meanLambda="11.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="238"
+                    deltaLambda="0.04" meanLambda="11.540000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="239"
+                    deltaLambda="0.04" meanLambda="11.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="240"
+                    deltaLambda="0.04" meanLambda="11.620000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="241"
+                    deltaLambda="0.04" meanLambda="11.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="242"
+                    deltaLambda="0.04" meanLambda="11.700000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="243"
+                    deltaLambda="0.04" meanLambda="11.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="244"
+                    deltaLambda="0.04" meanLambda="11.78" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="245"
+                    deltaLambda="0.04" meanLambda="11.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="246"
+                    deltaLambda="0.04" meanLambda="11.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="247"
+                    deltaLambda="0.04" meanLambda="11.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="248"
+                    deltaLambda="0.04" meanLambda="11.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="249"
+                    deltaLambda="0.04" meanLambda="11.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="250"
+                    deltaLambda="0.04" meanLambda="12.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="251"
+                    deltaLambda="0.04" meanLambda="12.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="252"
+                    deltaLambda="0.04" meanLambda="12.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="253"
+                    deltaLambda="0.04" meanLambda="12.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="254"
+                    deltaLambda="0.04" meanLambda="12.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="255"
+                    deltaLambda="0.04" meanLambda="12.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="256"
+                    deltaLambda="0.04" meanLambda="12.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="257"
+                    deltaLambda="0.04" meanLambda="12.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="258"
+                    deltaLambda="0.04" meanLambda="12.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="259"
+                    deltaLambda="0.04" meanLambda="12.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="260"
+                    deltaLambda="0.04" meanLambda="12.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="261"
+                    deltaLambda="0.04" meanLambda="12.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="262"
+                    deltaLambda="0.04" meanLambda="12.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="263"
+                    deltaLambda="0.04" meanLambda="12.540000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="264"
+                    deltaLambda="0.04" meanLambda="12.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="265"
+                    deltaLambda="0.04" meanLambda="12.620000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="266"
+                    deltaLambda="0.04" meanLambda="12.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="267"
+                    deltaLambda="0.04" meanLambda="12.700000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="268"
+                    deltaLambda="0.04" meanLambda="12.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="269"
+                    deltaLambda="0.04" meanLambda="12.78" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="270"
+                    deltaLambda="0.04" meanLambda="12.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="271"
+                    deltaLambda="0.04" meanLambda="12.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="272"
+                    deltaLambda="0.04" meanLambda="12.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="273"
+                    deltaLambda="0.04" meanLambda="12.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="274"
+                    deltaLambda="0.04" meanLambda="12.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="275"
+                    deltaLambda="0.04" meanLambda="13.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="276"
+                    deltaLambda="0.04" meanLambda="13.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="277"
+                    deltaLambda="0.04" meanLambda="13.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="278"
+                    deltaLambda="0.04" meanLambda="13.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="279"
+                    deltaLambda="0.04" meanLambda="13.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="280"
+                    deltaLambda="0.04" meanLambda="13.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="281"
+                    deltaLambda="0.04" meanLambda="13.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="282"
+                    deltaLambda="0.04" meanLambda="13.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="283"
+                    deltaLambda="0.04" meanLambda="13.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="284"
+                    deltaLambda="0.04" meanLambda="13.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="285"
+                    deltaLambda="0.04" meanLambda="13.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="286"
+                    deltaLambda="0.04" meanLambda="13.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="287"
+                    deltaLambda="0.04" meanLambda="13.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="288"
+                    deltaLambda="0.04" meanLambda="13.540000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="289"
+                    deltaLambda="0.04" meanLambda="13.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="290"
+                    deltaLambda="0.04" meanLambda="13.620000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="291"
+                    deltaLambda="0.04" meanLambda="13.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="292"
+                    deltaLambda="0.04" meanLambda="13.700000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="293"
+                    deltaLambda="0.04" meanLambda="13.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="294"
+                    deltaLambda="0.04" meanLambda="13.78" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="295"
+                    deltaLambda="0.04" meanLambda="13.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="296"
+                    deltaLambda="0.04" meanLambda="13.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="297"
+                    deltaLambda="0.04" meanLambda="13.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="298"
+                    deltaLambda="0.04" meanLambda="13.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="299"
+                    deltaLambda="0.04" meanLambda="13.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="300"
+                    deltaLambda="0.04" meanLambda="14.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="301"
+                    deltaLambda="0.04" meanLambda="14.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="302"
+                    deltaLambda="0.04" meanLambda="14.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="303"
+                    deltaLambda="0.04" meanLambda="14.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="304"
+                    deltaLambda="0.04" meanLambda="14.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="305"
+                    deltaLambda="0.04" meanLambda="14.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="306"
+                    deltaLambda="0.04" meanLambda="14.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="307"
+                    deltaLambda="0.04" meanLambda="14.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="308"
+                    deltaLambda="0.04" meanLambda="14.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="309"
+                    deltaLambda="0.04" meanLambda="14.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="310"
+                    deltaLambda="0.04" meanLambda="14.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="311"
+                    deltaLambda="0.04" meanLambda="14.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="312"
+                    deltaLambda="0.04" meanLambda="14.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="313"
+                    deltaLambda="0.04" meanLambda="14.540000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="314"
+                    deltaLambda="0.04" meanLambda="14.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="315"
+                    deltaLambda="0.04" meanLambda="14.620000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="316"
+                    deltaLambda="0.04" meanLambda="14.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="317"
+                    deltaLambda="0.04" meanLambda="14.700000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="318"
+                    deltaLambda="0.04" meanLambda="14.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="319"
+                    deltaLambda="0.04" meanLambda="14.780000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="320"
+                    deltaLambda="0.04" meanLambda="14.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="321"
+                    deltaLambda="0.04" meanLambda="14.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="322"
+                    deltaLambda="0.04" meanLambda="14.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="323"
+                    deltaLambda="0.04" meanLambda="14.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="324"
+                    deltaLambda="0.04" meanLambda="14.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="325"
+                    deltaLambda="0.04" meanLambda="15.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="326"
+                    deltaLambda="0.04" meanLambda="15.06" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="327"
+                    deltaLambda="0.04" meanLambda="15.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="328"
+                    deltaLambda="0.04" meanLambda="15.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="329"
+                    deltaLambda="0.04" meanLambda="15.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="330"
+                    deltaLambda="0.04" meanLambda="15.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="331"
+                    deltaLambda="0.04" meanLambda="15.26" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="332"
+                    deltaLambda="0.04" meanLambda="15.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="333"
+                    deltaLambda="0.04" meanLambda="15.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="334"
+                    deltaLambda="0.04" meanLambda="15.38" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="335"
+                    deltaLambda="0.04" meanLambda="15.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="336"
+                    deltaLambda="0.04" meanLambda="15.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="337"
+                    deltaLambda="0.04" meanLambda="15.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="338"
+                    deltaLambda="0.04" meanLambda="15.540000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="339"
+                    deltaLambda="0.04" meanLambda="15.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="340"
+                    deltaLambda="0.04" meanLambda="15.620000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="341"
+                    deltaLambda="0.04" meanLambda="15.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="342"
+                    deltaLambda="0.04" meanLambda="15.700000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="343"
+                    deltaLambda="0.04" meanLambda="15.74" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="344"
+                    deltaLambda="0.04" meanLambda="15.780000000000001" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="345"
+                    deltaLambda="0.04" meanLambda="15.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="346"
+                    deltaLambda="0.04" meanLambda="15.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="347"
+                    deltaLambda="0.04" meanLambda="15.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="348"
+                    deltaLambda="0.04" meanLambda="15.94" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="349"
+                    deltaLambda="0.04" meanLambda="15.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="350"
+                    deltaLambda="0.04" meanLambda="16.02" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="351"
+                    deltaLambda="0.04" meanLambda="16.060000000000002" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="352"
+                    deltaLambda="0.04" meanLambda="16.1" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="353"
+                    deltaLambda="0.04" meanLambda="16.14" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="354"
+                    deltaLambda="0.04" meanLambda="16.18" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="355"
+                    deltaLambda="0.04" meanLambda="16.22" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="356"
+                    deltaLambda="0.04" meanLambda="16.259999999999998" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="357"
+                    deltaLambda="0.04" meanLambda="16.3" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="358"
+                    deltaLambda="0.04" meanLambda="16.34" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="359"
+                    deltaLambda="0.04" meanLambda="16.380000000000003" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="360"
+                    deltaLambda="0.04" meanLambda="16.42" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="361"
+                    deltaLambda="0.04" meanLambda="16.46" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="362"
+                    deltaLambda="0.04" meanLambda="16.5" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="363"
+                    deltaLambda="0.04" meanLambda="16.54" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="364"
+                    deltaLambda="0.04" meanLambda="16.58" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="365"
+                    deltaLambda="0.04" meanLambda="16.62" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="366"
+                    deltaLambda="0.04" meanLambda="16.66" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="367"
+                    deltaLambda="0.04" meanLambda="16.700000000000003" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="368"
+                    deltaLambda="0.04" meanLambda="16.740000000000002" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="369"
+                    deltaLambda="0.04" meanLambda="16.78" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="370"
+                    deltaLambda="0.04" meanLambda="16.82" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="371"
+                    deltaLambda="0.04" meanLambda="16.86" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="372"
+                    deltaLambda="0.04" meanLambda="16.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="373"
+                    deltaLambda="0.04" meanLambda="16.939999999999998" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+                <SpectralIntervalsProperties bandNumber="374"
+                    deltaLambda="0.04" meanLambda="16.98" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>

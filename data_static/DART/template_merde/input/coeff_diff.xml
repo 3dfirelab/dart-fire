@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<DartFile build="v1217" version="5.8.1">
+    <Coeff_diff useCombinedYield="0" fluorescenceFile="0" fluorescenceProducts="0">
+        <LambertianMultiFunctions>
+            <LambertianMulti useSpecular="0" useMultiplicativeFactorForLUT="0" roStDev="0.0" ModelName="loam_gravelly_brown" databaseName="Lambertian_mineral.db" ident="loam_gravelly_brown">
+                <ProspectExternalModule isFluorescent="0" useProspectExternalModule="0"/>
+            </LambertianMulti>
+            <LambertianMulti useSpecular="0" useMultiplicativeFactorForLUT="0" roStDev="0.0" ModelName="reflect_equal_1_trans_equal_0_0" databaseName="Lambertian_mineral.db" ident="Lambertian_Phase_Function_1">
+                <ProspectExternalModule isFluorescent="0" useProspectExternalModule="0"/>
+            </LambertianMulti>
+            <LambertianMulti useSpecular="0" useMultiplicativeFactorForLUT="0" roStDev="0.0" ModelName="reflect_equal_0_trans_equal_0_0" databaseName="lambertian_ronan.db" ident="box_inside">
+                <ProspectExternalModule isFluorescent="0" useProspectExternalModule="0"/>
+            </LambertianMulti>
+            <LambertianMulti useSpecular="0" useMultiplicativeFactorForLUT="0" roStDev="0.0" ModelName="reflect_equal_0_trans_equal_1_0" databaseName="lambertian_ronan.db" ident="box_outside">
+                <ProspectExternalModule isFluorescent="0" useProspectExternalModule="0"/>
+            </LambertianMulti>
+            <LambertianMulti useSpecular="0" useMultiplicativeFactorForLUT="0" roStDev="0.0" ModelName="iron_black_weathered" databaseName="Lambertian_mineral.db" ident="steel sheet">
+                <ProspectExternalModule isFluorescent="0" useProspectExternalModule="0"/>
+            </LambertianMulti>
+        </LambertianMultiFunctions>
+        <HapkeSpecularMultiFunctions/>
+        <RPVMultiFunctions/>
+        <UnderstoryMultiFunctions integrationStepOnPhi="10" integrationStepOnTheta="1" outputLADFile="0"/>
+        <AirMultiFunctions>
+            <AirFunction useMultiplicativeFactorForLUT="0" ModelName="co2_1000k" databaseName="Fluid.db" ident="CO2"/>
+            <AirFunction useMultiplicativeFactorForLUT="0" ModelName="co_1000k" databaseName="Fluid.db" ident="CO"/>
+            <AirFunction useMultiplicativeFactorForLUT="0" ModelName="rayleigh_air" databaseName="Fluid.db" ident="none"/>
+            <AirFunction useMultiplicativeFactorForLUT="0" ModelName="h2o_1000k" databaseName="Fluid.db" ident="H2O"/>
+            <AirFunction useMultiplicativeFactorForLUT="0" ModelName="rayleigh_1_0" databaseName="Fluid.db" ident="Wildcard"/>
+            <AirFunction useMultiplicativeFactorForLUT="0" ModelName="soot_poitou" databaseName="fluid_Aerosols.db" ident="soot_poitou"/>
+            <AirFunction useMultiplicativeFactorForLUT="0" ModelName="clearocean" databaseName="Fluid.db" ident="acetone"/>
+        </AirMultiFunctions>
+        <PhaseExternMultiFunctions/>
+        <Temperatures>
+            <ThermalFunction usePrecomputedIPARs="0" singleTemperatureSurface="1" useOpticalFactorMatrix="0" idTemperature="thermal_function_290_310" meanT="300.0" deltaT="20.0" override3DMatrix="0"/>
+            <ThermalFunction usePrecomputedIPARs="0" singleTemperatureSurface="1" useOpticalFactorMatrix="0" idTemperature="0K" meanT="0.0" deltaT="0.0" override3DMatrix="1"/>
+        </Temperatures>
+    </Coeff_diff>
+</DartFile>

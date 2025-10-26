@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DartFile version="5.5.3">
+    <Coeff_diff>
+        <LambertianMultiFunctions>
+            <LambertianMulti ModelName="loam_gravelly_brown"
+                databaseName="Lambertian_mineral.db" ident="loam_gravelly_brown"
+                roStDev="0.0" useMultiplicativeFactorForLUT="0" useSpecular="0">
+                <ProspectExternalModule useProspectExternalModule="0"/>
+            </LambertianMulti>
+            <LambertianMulti ModelName="reflect_equal_1_trans_equal_0_0"
+                databaseName="Lambertian_mineral.db"
+                ident="Lambertian_Phase_Function_1" roStDev="0.0"
+                useMultiplicativeFactorForLUT="0" useSpecular="0">
+                <ProspectExternalModule useProspectExternalModule="0"/>
+            </LambertianMulti>
+            <LambertianMulti ModelName="reflect_equal_0_trans_equal_0_0"
+                databaseName="lambertian_ronan.db" ident="box_inside"
+                roStDev="0.0" useMultiplicativeFactorForLUT="0" useSpecular="0">
+                <ProspectExternalModule useProspectExternalModule="0"/>
+            </LambertianMulti>
+            <LambertianMulti ModelName="reflect_equal_0_trans_equal_1_0"
+                databaseName="lambertian_ronan.db" ident="box_outside"
+                roStDev="0.0" useMultiplicativeFactorForLUT="0" useSpecular="0">
+                <ProspectExternalModule useProspectExternalModule="0"/>
+            </LambertianMulti>
+        </LambertianMultiFunctions>
+        <HapkeSpecularMultiFunctions/>
+        <RPVMultiFunctions/>
+        <UnderstoryMultiFunctions integrationStepOnPhi="10"
+            integrationStepOnTheta="1" outputLADFile="0" specularEffects="0"/>
+        <AirMultiFunctions>
+            <AirFunction ModelName="co2_1000k" databaseName="Fluid.db" ident="CO2"/>
+            <AirFunction ModelName="co_1000k" databaseName="Fluid.db" ident="CO"/>
+            <AirFunction ModelName="rayleigh_air" databaseName="Fluid.db" ident="none"/>
+            <AirFunction ModelName="h2o_1000k" databaseName="Fluid.db" ident="H2O"/>
+            <AirFunction ModelName="rayleigh_1_1" databaseName="Fluid.db" ident="Wildcard"/>
+            <AirFunction ModelName="soot_poitou" databaseName="Fluid.db" ident="soot_poitou"/>
+        </AirMultiFunctions>
+        <WaterInterfaceMultiFunctions/>
+        <Temperatures>
+            <ThermalFunction deltaT="20.0"
+                idTemperature="thermal_function_290_310" meanT="300.0" override3DMatrix="0"/>
+            <ThermalFunction deltaT="20.0"
+                idTemperature="ThermalFunction290_310" meanT="300.0" override3DMatrix="0"/>
+            <ThermalFunction deltaT="0.0" idTemperature="0K" meanT="0.0" override3DMatrix="1"/>
+        </Temperatures>
+    </Coeff_diff>
+</DartFile>

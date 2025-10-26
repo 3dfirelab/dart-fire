@@ -1,0 +1,9 @@
+; ENVI Image to Image GCP File
+; base file: /mnt/landlord/Src/GeoMatchVis/agema.img
+; warp file: [Memory2] (3840x2880x3)
+; Base Image (x,y), Warp Image (x,y)
+;
+         27.250000        165.750000        476.250000       1852.750000
+         35.500000         56.000000        565.000000        440.000000
+        253.500000         64.750000       3377.750000        466.750000
+        269.200000        171.700000       3621.000000       1839.000000

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DartFile version="5.5.3">
+    <Phase calculatorMethod="0">
+        <AtmosphereRadiativeTransfer TOAtoBOA="0"/>
+        <ExpertModeZone albedoThreshold="1.0E-7"
+            distanceBetweenIlluminationSubCenters="0.25" expertMode="1"
+            illuminationRepartitionMode="2"
+            lightPropagationThreshold="0.0"
+            nbRandomPointsPerInteceptionAtmosphere="1"
+            nbSubSubcenterTurbidEmission="40" nbSubcenterVolume="2" nbThreads="4"/>
+        <DartInputParameters>
+            <nodefluxtracking gaussSiedelAcceleratingTechnique="0" numberOfIteration="5"/>
+            <SpectralDomainTir temperatureMode="1">
+                <TemperatureFile temperatureFileName="temperature.txt"/>
+            </SpectralDomainTir>
+            <SpectralIntervals>
+                <SpectralIntervalsProperties bandNumber="0"
+                    deltaLambda="0.02" meanLambda="3.9" spectralDartMode="2">
+                    <emissionLawNode emissionLaw="1"/>
+                </SpectralIntervalsProperties>
+            </SpectralIntervals>
+            <temperatureAtmosphere atmosphericApparentTemperature="1.0"/>
+            <nodeIlluminationMode illuminationMode="0" irradianceMode="0">
+                <irradianceDatabaseNode
+                    databaseName="dart_atmosphere.db"
+                    irradianceColumn="irradiance"
+                    irradianceTable="TOASolar"
+                    weightAtmosphereParameters="1" weightReflectanceParameters="1"/>
+                <SpectralIrradiance>
+                    <CommonParameters commonIrradianceCheckBox="1" commonSkylCheckBox="1"/>
+                    <SpectralIrradianceValue Skyl="0.0" bandNumber="0" irradiance="0"/>
+                </SpectralIrradiance>
+            </nodeIlluminationMode>
+        </DartInputParameters>
+        <DartProduct>
+            <dartModuleProducts allIterationsProducts="1"
+                brfProducts="1" lidarImageProducts="0" lidarProducts="0"
+                order1Products="1" radiativeBudgetProducts="1">
+                <BrfProductsProperties brfProduct="1" extrapolation="1"
+                    horizontalOversampling="1"
+                    ifSensorImageSimulation="1" image="1"
+                    luminanceProducts="1" maximalThetaImages="25.0"
+                    nb_scene="1" projection="0" sensorOversampling="1" sensorPlaneprojection="1">
+                    <ExpertModeZone_Etalement etalement="2">
+                        <ExpertModeZone_Projection keepNonProjectedImage="1"/>
+                    </ExpertModeZone_Etalement>
+                    <SensorImageSimulation importMultipleSensors="0">
+                        <Pinhole cameraRotation="0"
+                            defCameraOrientation="1" setImageSize="1">
+                            <Sensor sensorPosX="0" sensorPosY="0" sensorPosZ="1000"/>
+                            <CameraOrientation cameraPhi="45" cameraTheta="30"/>
+                            <ImageSize sizeImageX="40" sizeImageY="60"/>
+                        </Pinhole>
+                    </SensorImageSimulation>
+                </BrfProductsProperties>
+                <radiativeBudgetProperties budget3DParSurface="1"
+                    budget3DParType="0" budgetTotalParType="0"
+                    budgetUnitModeR="0" extrapolation="1"
+                    fIRfARfSRfINTR1DProducts="0" fIRfARfSRfINTR3DProducts="0"/>
+            </dartModuleProducts>
+            <maketModuleProducts MNEProducts="0" areaMaketProducts="0"
+                coverRateProducts="0" laiProducts="0"/>
+        </DartProduct>
+    </Phase>
+</DartFile>

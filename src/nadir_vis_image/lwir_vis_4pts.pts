@@ -1,0 +1,9 @@
+; ENVI Image to Image GCP File
+; base file: /mnt/landlord/Src/GeoMatchVis/optris.img
+; warp file: [Memory2] (3840x2880x3)
+; Base Image (x,y), Warp Image (x,y)
+;
+        108.500000         87.000000        565.000000        441.000000
+        280.000000         88.000000       3379.000000        464.000000
+        295.000000        173.000000       3622.000000       1840.000000
+        103.500000        173.750000        476.250000       1852.750000

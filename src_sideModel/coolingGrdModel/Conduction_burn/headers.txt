@@ -1,0 +1,15 @@
+Conduction_TC_K.csv
+
+Column order:
+
+time, P1_Top, P1_Bot, P2_Top, P2_Bot, P3_Top, P3_Bot, P4_Top, P4_Bot, P5_Top, P5_Bot, P7_Top, P7_Bot, P9_Top, P9_Bot, P10_Top, P10_Bot, P11_Top, P11_Bot
+
+
+
+Conduction_MWIR_K.csv
+
+Column order:
+
+seconds, P1, P2, P3, P5, P7, P9, P10, P11
+
+******MWIR seconds start at the TC timestamp: 12:21:20

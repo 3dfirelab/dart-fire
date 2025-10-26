@@ -1,0 +1,4 @@
+for now, I am just using data from the burn 172
+I am trying to fit a gamma distribution on the TC time serie, assuming that they pick at the flame front.
+
+later we should consider checking if FI have an impact
