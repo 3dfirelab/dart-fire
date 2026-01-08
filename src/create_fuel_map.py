@@ -12,7 +12,7 @@ from matplotlib import cm
 from PIL import Image
 import cv2
 import pdb
-import asciitable
+#import asciitable
 import sys
 
 #homebrewed 
@@ -161,8 +161,8 @@ def create_mask_map_obs(inputConfig, z_mesh, diag_res_cte, flag_plot=False):
     
     #create fuel map (2D) and estimate fueld load per veg type
     ######################
-    #fuelMap  = np.zeros(gray_img.shape,dtype=np.int)
-    fuelMap = np.zeros(gray_img.shape,dtype=np.dtype([('species',np.int),('load',np.float),('sv',np.float),('density',np.float),('height',np.float),('temperature',np.float)]))
+    #fuelMap  = np.zeros(gray_img.shape,dtype=int)
+    fuelMap = np.zeros(gray_img.shape,dtype=np.dtype([('species',int),('load',float),('sv',float),('density',float),('height',float),('temperature',float)]))
     fuelMap = fuelMap.view(np.recarray)
 
     for i, range_fuel in enumerate(fuel_type):
@@ -276,8 +276,8 @@ def create_mask_map(flag_model_obs, inputConfig, z_mesh, diag_res_cte, flag_plot
         
         #z_mesh = np.arange(0,inputConfig.params_3DFS['Lz']+inputConfig.params_3DFS['dz'],inputConfig.params_3DFS['dz'])
 
-        fuelMap = np.zeros(diag_res_cte.shape,dtype=np.dtype([('species',np.int),('load',np.float),('sv',np.float),\
-                                                              ('density',np.float),('height',np.float),('temperature',np.float)]))
+        fuelMap = np.zeros(diag_res_cte.shape,dtype=np.dtype([('species',int),('load',float),('sv',float),\
+                                                              ('density',float),('height',float),('temperature',float)]))
         fuelMap = fuelMap.view(np.recarray)
         idx = np.where(diag_res_cte.plotMask == 2)
         fuelMap.species[idx] =  1  # only one species

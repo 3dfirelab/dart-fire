@@ -22,7 +22,6 @@ import datetime
 import subprocess
 import shutil
 import struct
-import asciitable
 #sys.path.append('./correlation-master/')
 #import correlation
 #from skimage.measure import structural_similarity as ssim_here

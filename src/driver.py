@@ -16,7 +16,6 @@ mpl.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib import cm
 import argparse
-import asciitable
 import cv2
 from PIL import Image, ImageDraw
 import operator
@@ -31,7 +30,7 @@ import pandas
 
 #import warnings
 #warnings.filterwarnings("error") # this catch too many warning
-np.warnings.filterwarnings('error', category=np.VisibleDeprecationWarning) # to stop at  VisibleDeprecationWarning
+#np.warnings.filterwarnings('error', category=np.VisibleDeprecationWarning) # to stop at  VisibleDeprecationWarning
 #np.warnings.filterwarnings('error', category=RuntimeWarning) # to stop at  RuntimeWarning like divide / 0
 
 #homebrewed
@@ -1574,7 +1573,7 @@ def runFireScene(inputConfig, FireName, flag_parallel, flag_restart):
                 if inputConfig.params_DART['useDAO']: flag2run = 'onlyDart'
                 Firescene = None # free memory
                 rteModel.run_dart(inputConfig, root_postproc, FireName, time_requested=round(time,2),flag2run=flag2run)
-
+    
                 #plus run for the radiative plus integration
                 if inputConfig.params_DART['flag_run_sensitivity']:
                     print('')

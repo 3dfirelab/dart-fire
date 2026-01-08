@@ -57,7 +57,7 @@ def test_if_dartSim_done(inputConfig,root_postproc,FireName,time_requested,getFR
     DARTimageflag = '{:s}_'.format(inputConfig.params_DART['dart_config_bands']) \
                     if ('dart_config_bands' in inputConfig.params_DART.keys()) else ''
     
-    run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time_requested,2))*np.array([100,1]),dtype=np.int)[::-1])+suffix
+    run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time_requested,2))*np.array([100,1]),dtype=int)[::-1])+suffix
     run_name_original = root_dart_simulation + run_name.replace('{:s}t_'.format(DARTimageflag),FireName+'_')
     
     dir_Savedmaket  = root_postproc + 'DART_maket/simulations/' + run_name
@@ -108,7 +108,7 @@ def run_dart(inputConfig,root_postproc,FireName,time_requested=None,flag_set_up_
 
     DARTimageflag = '{:s}_'.format(inputConfig.params_DART['dart_config_bands']) \
                     if ('dart_config_bands' in inputConfig.params_DART.keys()) else ''
-    run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time_requested,2))*np.array([100,1]),dtype=np.int)[::-1])+suffix
+    run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time_requested,2))*np.array([100,1]),dtype=int)[::-1])+suffix
     run_name_original = dir_in + run_name
     
     run_name = run_name.replace('{:s}t_'.format(DARTimageflag),FireName+'_')
@@ -178,6 +178,7 @@ def run_dart(inputConfig,root_postproc,FireName,time_requested=None,flag_set_up_
             process = subprocess.Popen(["../../bin/atmosphereMaket.exe", "-path", run_name], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
             output, error = process.communicate()
     elif (flag2run == 'onlyDart'):
+            #print('PASS ONLYDART')
             process = subprocess.Popen(['./dart-only.sh', run_name], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
             output, error = process.communicate()
     else: 
@@ -185,7 +186,10 @@ def run_dart(inputConfig,root_postproc,FireName,time_requested=None,flag_set_up_
         print('********  stop in rteModel.run_dart') 
         print('          bad flag2run = ', flag2run)
     #process = subprocess.Popen(['./dart-full.sh', run_name], stderr=subprocess.PIPE).wait()
-    
+   
+    #MERDE
+    return 
+
     #process = subprocess.Popen(['./dart-full.sh', run_name], stdout=subprocess.PIPE, stderr=subprocess.PIPE).wait()
     #process.wait()
 

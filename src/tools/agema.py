@@ -6,7 +6,6 @@ import numpy as np
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 from scipy import io, ndimage
-import asciitable
 import datetime 
 import os
 import sys

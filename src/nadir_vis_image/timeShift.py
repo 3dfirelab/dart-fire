@@ -3,7 +3,6 @@ from builtins import range
 import numpy as np 
 import matplotlib as mpl
 import matplotlib.pyplot as plt
-import asciitable
 import sys
 import glob
 import pdb 

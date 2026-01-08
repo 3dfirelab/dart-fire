@@ -18,7 +18,6 @@ import netCDF4
 import subprocess
 import glob 
 from struct import unpack
-import asciitable 
 from xml.dom import minidom
 import itertools
 import multiprocessing
@@ -225,7 +224,7 @@ def dump_dart_xml(inputConfig, root_postproc, name_simu,
     DARTimageflag = '{:s}_'.format(inputConfig.params_DART['dart_config_bands']) \
                     if ('dart_config_bands' in inputConfig.params_DART.keys()) else ''
 
-    run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time,2))*np.array([100,1]),dtype=np.int)[::-1])+suffix
+    run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time,2))*np.array([100,1]),dtype=int)[::-1])+suffix
     run_name_original = dir_out + run_name
     
     #copy template simulation configuration
@@ -240,10 +239,13 @@ def dump_dart_xml(inputConfig, root_postproc, name_simu,
         template_dir_ = '../data_static/DART/'+template_dir
         flag_run_phase = True
     else:
-        run_name00 = '{:s}_{:03d}_{:02d}_s'.format(name_simu,*np.array(math.modf(round(time00,2))*np.array([100,1]),dtype=np.int)[::-1])+suffix
+        run_name00 = '{:s}_{:03d}_{:02d}_s'.format(name_simu,*np.array(math.modf(round(time00,2))*np.array([100,1]),dtype=int)[::-1])+suffix
         run_name_original00 = root_dart_simulation + run_name00
         template_dir_ = run_name_original00
         flag_run_phase = False
+        #pdb.set_trace()
+        #template_dir_ = os.path.dirname(os.path.abspath(__file__)) + '/../data_static/DART/'+template_dir
+        #flag_run_phase = True
 
     for file_ in glob.glob(template_dir_+'/input/*.txt'): #temperature file needed by phases in lux mode
         shutil.copy(file_, run_name_original+'/input/')
@@ -1015,12 +1017,12 @@ def get_lut_gas(lut, specie, ):
     for ii, name in enumerate(lut.name):
         if specie == name.split('_')[0].lower():
             idx_specie.append(ii)
-            lut_temp.append( np.float(lut.name[ii].split('_')[1].split('k')[0]) )
+            lut_temp.append( float(lut.name[ii].split('_')[1].split('k')[0]) )
    
     lut = lut[(idx_specie,)]
     lut_temp = np.array(lut_temp)
    
-    lut_out = np.array([('m',0,'m','m',0.)]*lut.shape[0],dtype=np.dtype([ (x,y[0]) for x,y in lut.dtype.fields.items()] + [('temp',np.dtype(np.float))]))
+    lut_out = np.array([('m',0,'m','m',0.)]*lut.shape[0],dtype=np.dtype([ (x,y[0]) for x,y in lut.dtype.fields.items()] + [('temp',np.dtype(float))]))
     lut_out = lut_out.view(np.recarray)
     lut_out.id = lut.id
     lut_out.ident = lut.ident
@@ -2058,7 +2060,7 @@ def load_DART_output(inputConfig,root_postproc,FireName,time_requested,sensor=''
     if time_requested is None:
         run_name = FireName
     else:
-        run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time_requested,2))*np.array([100,1]),dtype=np.int)[::-1])+suffix
+        run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time_requested,2))*np.array([100,1]),dtype=int)[::-1])+suffix
         run_name = run_name.replace('{:s}t_'.format(DARTimageflag),FireName+'_')
 
     if (product != 'Radiance') & ('ITER' not in sensor):
@@ -2191,7 +2193,7 @@ def compute_true_FRP(inputConfig, FireName, root_postproc, time_requested ):
     DARTimageflag = '{:s}_'.format(inputConfig.params_DART['dart_config_bands']) \
                     if ('dart_config_bands' in inputConfig.params_DART.keys()) else ''
 
-    run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time_requested,2))*np.array([100,1]),dtype=np.int)[::-1])+'_sens_box'
+    run_name = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag,*np.array(math.modf(round(time_requested,2))*np.array([100,1]),dtype=int)[::-1])+'_sens_box'
     run_name = run_name.replace('{:s}t_'.format(DARTimageflag),FireName+'_')
 
     dir_input  =  root_dart_simulation + run_name + '/input/'
@@ -2249,15 +2251,23 @@ def compute_true_FRP(inputConfig, FireName, root_postproc, time_requested ):
         
             band = 'BAND{:d}/'.format(i_band)
             rb_file = dir_output + band + 'RADIATIVE_BUDGET/ITERX/RadiativeBudgetFigures.txt'
-            reader = asciitable.NoHeader()
-            reader.data.splitter.delimiter = '\t'
-            reader.data.splitter.process_line = None
-            reader.data.start_line = 1
-            data = reader.read(rb_file)
+            # Skip the first line if it's a header, adjust skiprows accordingly
+            data = np.loadtxt(rb_file, delimiter='\t', skiprows=1)
+
+            # intecept_energy = data[:, 0]  # if you need col1
+            # surface_area    = data[:, 3]  # if you need col4
+            intecept_energy = data[:, 4]    # col5 (0-based index)
+            surface_area    = data[:, 8]    # col9 (0-based index)
+            
+            #reader = asciitable.NoHeader()
+            #reader.data.splitter.delimiter = '\t'
+            #reader.data.splitter.process_line = None
+            #reader.data.start_line = 1
+            #data = reader.read(rb_file)
             #intecept_energy = np.array(data['col1'])
             #surface_area    = np.array(data['col4'])
-            intecept_energy = np.array(data['col5'])
-            surface_area    = np.array(data['col9'])
+            #intecept_energy = np.array(data['col5'])
+            #surface_area    = np.array(data['col9'])
 
             for idx in idx_triangle_box:
                 exitance += intecept_energy[idx] * bands_width[i_band] * surface_area[idx]

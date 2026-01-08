@@ -4,7 +4,6 @@ from builtins import range
 from past.utils import old_div
 import numpy as np
 import datetime
-import asciitable
 import math 
 from windrose import WindroseAxes
 import matplotlib
@@ -67,7 +66,7 @@ def read_2Dsonic(filename, varname, ignition_time, time_serie):
     out.time = time_serie
 
     #define reader
-    reader = asciitable.Basic()
+    #reader = asciitable.Basic()
     reader.header.splitter.delimiter = ','
     reader.header.splitter.process_line = None
     reader.header.start_line = 1

@@ -18,7 +18,6 @@ from skimage import feature, measure, exposure, filters
 import scipy
 import matplotlib.pyplot as plt
 import matplotlib as mpl
-import asciitable
 import datetime
 from PIL import Image, ImageDraw
 import simplekml

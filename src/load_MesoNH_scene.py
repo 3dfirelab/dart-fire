@@ -17,7 +17,6 @@ from scipy import interpolate
 import importlib
 from vtk import *
 from vtk.util import numpy_support as VN
-import asciitable 
 import glob 
 import math 
 from osgeo import gdal,osr,ogr

@@ -21,7 +21,6 @@ import datetime
 import subprocess
 import shutil
 from scipy import io,ndimage,stats,signal 
-import shapefile
 from osgeo import gdal,osr,ogr
 from scipy import interpolate
 from matplotlib import cm
@@ -31,7 +30,6 @@ from matplotlib.widgets import Button
 import socket
 import scipy 
 import math 
-import asciitable
 import pandas
 from mpl_toolkits.axes_grid1 import make_axes_locatable
 from netCDF4 import Dataset

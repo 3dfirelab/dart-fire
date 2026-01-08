@@ -1364,7 +1364,7 @@ def dump_dart_xml(inputConfig,time_ff,time_ff00,i_time,name_simu,dx,dy,dz,xs,ys,
     if flag_set_up_box4_RadFlux:
         outputDir = root_postproc + \
                 '/DART_maket/simulations/{:s}t_{:03d}_{:02d}_s_sens_box/'.\
-                                                                    format(DARTimageflag,*np.array(math.modf(round(time_ff,2))*np.array([100,1]),dtype=np.int)[::-1] )     
+                                                                    format(DARTimageflag,*np.array(math.modf(round(time_ff,2))*np.array([100,1]),dtype=int)[::-1] )     
     else:
         if inputConfig.params_DART['flag_run_sensitivity']:
             suffix = '_sens'
@@ -1372,7 +1372,7 @@ def dump_dart_xml(inputConfig,time_ff,time_ff00,i_time,name_simu,dx,dy,dz,xs,ys,
             suffix = ''
         outputDir = root_postproc + \
                 '/DART_maket/simulations/{:s}t_{:03d}_{:02d}_s'.\
-                                                                    format(DARTimageflag,*np.array(math.modf(round(time_ff,2))*np.array([100,1]),dtype=np.int)[::-1])+suffix+'/' 
+                                                                    format(DARTimageflag,*np.array(math.modf(round(time_ff,2))*np.array([100,1]),dtype=int)[::-1])+suffix+'/' 
     ensure_dir(outputDir)
     
     print('dump xml files and temperature.txt needed by DART in dir=',outputDir)

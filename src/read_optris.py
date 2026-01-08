@@ -6,7 +6,6 @@ from builtins import object
 from past.utils import old_div
 import glob
 import pdb 
-import asciitable
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np 

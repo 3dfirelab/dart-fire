@@ -17,10 +17,11 @@ import pickle
 from netCDF4 import Dataset
 import numpy.lib.recfunctions as rfn
 import pandas
+import scipy
 
 #homebrewed
-sys.path.append('../../Process_FDS/')
-sys.path.append('../../Process_FDS/data_static/')
+sys.path.append('../../process_FDS/')
+sys.path.append('../../process_FDS/data_static/')
 import processFDS
 import processFDS_tools
 import fireScene2D as fS2D
@@ -243,6 +244,7 @@ def extract_fireScene_from_FDS(inputConfig, Output_dir, flag_plot=False):
     #--------------
     itime_saved = 0
     plotMask = None; arrivalTime = None
+    mask_data = None 
     #pdb.set_trace()
     for itime in range(len(processFDS.process_input_data.timea)): # do not process last time step as we need i and i+1 iteration in the loop
 
@@ -285,11 +287,32 @@ def extract_fireScene_from_FDS(inputConfig, Output_dir, flag_plot=False):
 
             #init arrival time array
             arrivalTime = np.zeros_like(plotMask) - 999
-
+        
+        #interpolated
+        if mask_data is None: 
+            mask_data = np.where(processFDS.process_input_data.qq[:,:,:,3] != 0)
+            #grid
+            grid_x = .5*(processFDS.process_input_data.xg[1:]+processFDS.process_input_data.xg[:-1])
+            grid_y = .5*(processFDS.process_input_data.yg[1:]+processFDS.process_input_data.yg[:-1])
+            grid_z = .5*(processFDS.process_input_data.zg[1:]+processFDS.process_input_data.zg[:-1])
+            
+            points = np.column_stack((grid_x[mask_data[0]], grid_y[mask_data[1]], grid_z[mask_data[2]]))
+            
+            X, Y, Z = np.meshgrid(grid_x, grid_y, grid_z, indexing='ij')
+        
         #print np.max(processFDS.process_input_data.qq[:,:,:,3])
         #print np.min(processFDS.process_input_data.qq[:,:,:,3])
         #pdb.set_trace()
-   
+        
+        #interpolation in python
+        for ivar in range(processFDS.process_input_data.nvar):
+            print('interpolation 3d field:',end='')
+            values = processFDS.process_input_data.qq[:,:,:,ivar][mask_data].flatten()
+            print(f' {ivar}/{processFDS.process_input_data.nvar-1} ... ',end='\r')
+            #mm = np.copy(processFDS.process_input_data.qq[:,:,:,ivar])
+            processFDS.process_input_data.qq[:,:,:,ivar]= scipy.interpolate.griddata(points, values, (X, Y, Z), method='nearest')
+
+
 
         # load the radiative flux
         #-----------------------------
@@ -354,11 +377,11 @@ def extract_fireScene_from_FDS(inputConfig, Output_dir, flag_plot=False):
         FireScene2D.temp       = processFDS.process_input_data.qq[:,:,:,ivar][:,:,1]
 
         np.savez(Output_dir +'fireScene_' + inputConfig.params_2DFS['fire_name']                                                       \
-                           + '_t_{:04d}_{:02d}.npz'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=np.int)[::-1] ),\
+                           + '_t_{:04d}_{:02d}.npz'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=int)[::-1] ),\
                            time=time_iteration,fs2d=FireScene2D                                                                                )
         atmScene    = None
         np.savez(Output_dir +'atmScene_' + inputConfig.params_2DFS['fire_name']                                                        \
-                           + '_t_{:04d}_{:02d}.npz'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=np.int)[::-1]), \
+                           + '_t_{:04d}_{:02d}.npz'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=int)[::-1]), \
                            time=time_iteration,atm=atmScene                                                                                   )
 
         #save fds model scene in npy format for use in DART. Use same format as firescene3d output
@@ -610,10 +633,10 @@ def extract_fireScene_from_FDS(inputConfig, Output_dir, flag_plot=False):
         #save fds scene
         #----------------
         np.save(Output_dir +'FDSScene_' + inputConfig.params_2DFS['fire_name']                                                                  \
-                           + '_t_{:04d}_{:02d}.npy'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=np.int)[::-1]), \
+                           + '_t_{:04d}_{:02d}.npy'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=int)[::-1]), \
                            Firescene                                                                                                             )
         np.save(Output_dir +'FDSScene_time_' + inputConfig.params_2DFS['fire_name']                                                             \
-                           + '_t_{:04d}_{:02d}.npy'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=np.int)[::-1]), \
+                           + '_t_{:04d}_{:02d}.npy'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=int)[::-1]), \
                            [time_iteration]                                                                                                      )
 
         if  FireScene2D is not None:
@@ -711,7 +734,7 @@ def compute_residenceTime(inputConfig, ff_flow_here, timeSeries, plotMask, arriv
     for i_time, time_iteration in enumerate(time_saved):
         try:
             Firescene = np.load(Output_dir +'FDSScene_' + inputConfig.params_2DFS['fire_name']                                                     \
-                                                + '_t_{:04d}_{:02d}.npy'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=np.int)[::-1]))
+                                                + '_t_{:04d}_{:02d}.npy'.format( *np.array(math.modf(round(time_iteration,2))*np.array([100,1]),dtype=int)[::-1]))
         except:
             pdb.set_trace()
         Firescene = Firescene.view(np.recarray)
@@ -889,7 +912,7 @@ def process_modelOutput(inputConfig, FireName, flag_plot=False,flag_parallel=Fal
         for i_time, time in enumerate(time_all_frame):
 
             time_fireScene, FireScene2D = np.load(Output_dir +'fireScene_' + inputConfig.params_2DFS['fire_name'] + \
-                                                             '_t_{:04d}_{:02d}.npy'.format( *np.array(math.modf(round(time,2))*np.array([100,1]),dtype=np.int)[::-1] ) )
+                                                             '_t_{:04d}_{:02d}.npy'.format( *np.array(math.modf(round(time,2))*np.array([100,1]),dtype=int)[::-1] ) )
 
             plt.imshow(np.ma.masked_where((diag_res_cte.arrivalTime <= 0)|(diag_res_cte.arrivalTime >= .9*9.e9),diag_res_cte.arrivalTime).T,origin='lower')
             plt.imshow(np.ma.masked_where(FireScene2D.front==0,FireScene2D.front).T,origin='lower',cmap=cm.Greys_r)

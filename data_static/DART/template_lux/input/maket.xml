@@ -2,8 +2,8 @@
 <DartFile build="v1259" version="5.8.10">
     <Maket useRandomGenerationSeed="0" hideRB="0" exactlyPeriodicScene="0" dartZone="0">
         <Scene>
-            <CellDimensions z="0.04" x="0.04" roundToExact="0"/>
-            <SceneDimensions y="4.0" x="4.0"/>
+            <CellDimensions z="0.03" x="0.1" roundToExact="0"/>
+            <SceneDimensions y="6.0" x="6.0"/>
         </Scene>
         <RandomGenerationParameters generationSeed="733426921"/>
         <Soil>

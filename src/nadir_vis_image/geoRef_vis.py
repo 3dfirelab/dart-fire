@@ -33,7 +33,6 @@ import datetime
 import subprocess
 import shutil
 import struct
-import asciitable
 
 #homebrewed
 import read_optris
@@ -306,7 +305,7 @@ def screenOutNoneFireImage_and_copy(FireName,inputConfig, image_in, ignition_tim
     time_image_to_copy = []
     time_in_file = os.path.isfile(os.path.dirname(image_in[0])+'/time_filename.txt')
     if time_in_file:
-        reader = asciitable.NoHeader()
+        #reader = asciitable.NoHeader()
         reader.data.splitter.delimiter = ' '
         reader.data.splitter.process_line = None
         data = reader.read(os.path.dirname(image_in[0])+'/time_filename.txt')
@@ -540,7 +539,7 @@ def georef_visible_image(FireName,ignition_time,end_time, inputConfig, grid_e, g
                 print('for ref image: ', image_ref)
                 print('file : ','cfPixel_'+fireName_short+'_'+ os.path.basename(image_ref).split('.')[0]+'.pts')
                 pdb.set_trace()
-            reader = asciitable.NoHeader()
+            #reader = asciitable.NoHeader()
             reader.data.splitter.delimiter = ' '
             reader.data.start_line = 0
             reader.data.splitter.process_line = None
@@ -590,7 +589,7 @@ def georef_visible_image(FireName,ignition_time,end_time, inputConfig, grid_e, g
     ##########################################
 
     #load image time
-    reader = asciitable.NoHeader()
+    #reader = asciitable.NoHeader()
     reader.data.splitter.delimiter = ' '
     reader.data.start_line = 0
     reader.data.splitter.process_line = None
@@ -711,7 +710,7 @@ def georef_visible_image(FireName,ignition_time,end_time, inputConfig, grid_e, g
 
     #time geo frame
     ##################
-    reader = asciitable.NoHeader()
+    #reader = asciitable.NoHeader()
     reader.data.splitter.delimiter = ' '
     reader.data.start_line = 0
     reader.data.splitter.process_line = None

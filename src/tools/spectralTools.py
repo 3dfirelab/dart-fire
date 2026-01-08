@@ -5,7 +5,6 @@ from past.utils import old_div
 import sys, os, glob, pdb
 import numpy as np 
 import matplotlib.pyplot as plt
-import asciitable
 from scipy import interpolate
 import pandas as pd
 

@@ -14,7 +14,6 @@ import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
 from matplotlib import cm
 import argparse
-import asciitable
 import cv2
 from scipy import interpolate, ndimage
 import subprocess

@@ -17,7 +17,7 @@ import argparse
 import multiprocessing
 
 #homebrewed
-sys.path.append(os.environ['HOME']+'/Src/FireScene/src/loadExtraScene/')
+sys.path.append(os.environ['HOME']+'/Src/dart-fire/src/loadExtraScene/')
 import read_fds_bf
 import read_fds_prof
 import read_fds_obst
@@ -1120,7 +1120,7 @@ def addAcetone(mockup, inputConfig, dirdata, time, id_opti=3, obstName='ACETONE 
 ##############################################################
 def setUpDartWithDAO(root_postproc, inputConfig, Firescene, xs, ys, zs, dxy, dz, time, \
                        simulation_name, run_name, dir_simulation, fv_thresholds, T_ambient, curtainLoc,flag_run_phase, flag_extraFDS=False, flag_box=False, flag_debug=False, flag_onecell=False):
-   
+  
     if inputConfig.params_DART['flag_run_sensitivity']: run_name += '_sens'
     if flag_box                                       : run_name += '_box'
     dir_current_simulation = dir_simulation+'simulations/'+run_name+'/'
@@ -1131,20 +1131,23 @@ def setUpDartWithDAO(root_postproc, inputConfig, Firescene, xs, ys, zs, dxy, dz,
     #print ('simulation_name ='+simulation_name)
     #print ('run_name        ='+run_name)
    
-    '''dirFireSceneSrc = '/home/paugam/Src/FireScene/src/'
+    dirFireSceneSrc = '/home/paugam/Src/dart-fire/src/'
     template_dir = 'template'
     if inputConfig.params_DART['useLux']:
         template_dir = template_dir + '_lux'
     #flag_test_geo = True
     #if flag_test_geo:
     #    template_dir = template_dir + '_noAtm_grdBB'
-    #shutil.copy(dirFireSceneSrc+'../data_static/DART/'+template_dir+'/input/coeff_diff.xml', dir_current_simulation+'input/coeff_diff.xml.bak')
+    shutil.copy(dirFireSceneSrc+'../data_static/DART/'+template_dir+'/input/coeff_diff.xml', dir_current_simulation+'input/coeff_diff.xml.bak')
     print('----------')
     print('template = '+template_dir)
     print('----------')
-    '''
-    shutil.copy(dir_current_simulation+'/input/coeff_diff.xml', dir_current_simulation+'input/coeff_diff.xml.bak')
     
+    try:
+        shutil.copy(dir_current_simulation+'/input/coeff_diff.xml', dir_current_simulation+'input/coeff_diff.xml.bak')
+    except: 
+        pdb.set_trace()
+
     flag_removeAtm = False
     if ('removeAtm' in inputConfig.params_3DFS.keys()):
         flag_removeAtm = inputConfig.params_3DFS['removeAtm']
@@ -1251,11 +1254,9 @@ def setUpDartWithDAO(root_postproc, inputConfig, Firescene, xs, ys, zs, dxy, dz,
     else:
         coeff_diff_dir_ = DART_LOCAL + 'simulations/' + simulation_name + run_name.replace('{:s}t_'.format(DARTimageflag),'_') + '/input/'
         lut_opticProp_coeff_diff = loadOpticProp2CoeffDiff.loadOpticProp2CoeffDiff(coeff_diff_dir_, databaseName, onlySelectedTemp= onlySelectedTemp,flag_saving=False)
-        lut_co2 = get_lut_gas(lut_opticProp_coeff_diff, 'co2')
-        lut_h2o = get_lut_gas(lut_opticProp_coeff_diff, 'h2o')
-        lut_co  = get_lut_gas(lut_opticProp_coeff_diff, 'co' )
+        lut_gas = get_lut_gas(lut_opticProp_coeff_diff,)
         lut_veg  = get_lut_veg(lut_opticProp_coeff_diff)
-        lut = [lut_co2, lut_co, lut_h2o, lut_veg, lut_opticProp_coeff_diff]
+        lut = [lut_gas, lut_veg, lut_opticProp_coeff_diff]
 
     
     # create new scene (or replace existing scene)
@@ -1264,6 +1265,8 @@ def setUpDartWithDAO(root_postproc, inputConfig, Firescene, xs, ys, zs, dxy, dz,
         sim = dao.createNewScene(simulation_name+run_name.replace('{:s}t_'.format(DARTimageflag),'_'), DART_HOME, DART_LOCAL, (length, width, height), (length, height), lux_mode=inputConfig.params_DART['useLux'])
         onecellDim = nx,ny,nz,dxy,dz
     else:
+        print('(length, width, height) ', length, width, height, end='\n')
+        print('(dxy, dz) ', dxy, dz, end='\n')
         sim = dao.createNewScene(simulation_name+run_name.replace('{:s}t_'.format(DARTimageflag),'_'), DART_HOME, DART_LOCAL, (length, width, height), (dxy, dz), lux_mode=inputConfig.params_DART['useLux'])
         onecellDim = None 
     out = sim.getOutputDAO()
@@ -1396,7 +1399,7 @@ def setUpDartWithDAO(root_postproc, inputConfig, Firescene, xs, ys, zs, dxy, dz,
     #mockup.save(sceneSize=size, cellSize=cell, centeredCube=False)
     mockup.save( centeredCube=False)
     print('   mockup saved')
-    
+   
     
     rteModel.run_dart(inputConfig, root_postproc, simulation_name, time_requested=round(time,2), flag_set_up_box4_RadFlux=flag_box, flag2run='atmosphere')
    
@@ -1437,7 +1440,7 @@ def createCube(xyz, sizeXYZ):
 
 
 #######################################################
-def run_dao(inputConfig, FireName, dxy, dz, time, root_postproc,dir_3DFS, dir_out, fv_thresholds, T_ambient, curtainLoc, flag_extraFDS, flag_box, flag_run_phase, flag_debug=False, flag_onecell=None):
+def run_dao(inputConfig, FireName, dxy, dz, time, root_postproc, dir_3DFS, dir_out, fv_thresholds, T_ambient, curtainLoc, flag_extraFDS, flag_box, flag_run_phase, flag_debug=False, flag_onecell=None):
     
     DARTimageflag = '{:s}_'.format(inputConfig.params_DART['dart_config_bands']) \
                     if ('dart_config_bands' in inputConfig.params_DART.keys()) else ''
@@ -1446,9 +1449,10 @@ def run_dao(inputConfig, FireName, dxy, dz, time, root_postproc,dir_3DFS, dir_ou
     run_name  = '{:s}t_{:03d}_{:02d}_s'.format(DARTimageflag, *np.array(math.modf(round(time,2))*np.array([100,1]),dtype=int)[::-1] ) #'t_039_00_s'#_luxDAO'
 
     #load firescene
-    with open(dir_3DFS+ '3DfS_t_{:04d}_{:02d}.pickle'.format( *np.array(math.modf(round(time,2))*np.array([100,1]),dtype=int)[::-1] ), 'rb') as infile:
-        xs,ys,zs,wind_speed,Firescene = pickle.load(infile)
-   
+    xs,ys,zs,wind_speed,Firescene = myPickle.decompress(dir_3DFS+ '3DfS_t_{:04d}_{:02d}.pickle.pbz2'.format( \
+                                                                      *np.array(math.modf(round(time,2))*np.array([100,1]),dtype=int)[::-1] ) )
+    xs-=xs[0]
+    ys-=ys[0]
     mesg = setUpDartWithDAO(root_postproc, inputConfig, Firescene, xs,ys,zs, dxy,dz, time, 
                        name_simu, run_name, dir_out.replace('simulations',''), fv_thresholds, T_ambient, curtainLoc, flag_run_phase, flag_extraFDS=flag_extraFDS,flag_box=flag_box, flag_debug=flag_debug, flag_onecell=flag_onecell)
 
@@ -1466,8 +1470,11 @@ def run_dao_noLoading(inputConfig, FireName, dxy, dz, time, root_postproc,dir_3D
 
     xs,ys,zs,wind_speed,Firescene = loadedData 
    
+    xs-=xs[0]
+    ys-=ys[0]
     mesg = setUpDartWithDAO(root_postproc, inputConfig, Firescene, xs,ys,zs, dxy,dz, time, 
                        name_simu, run_name, dir_out.replace('simulations',''), fv_thresholds, T_ambient, curtainLoc, flag_run_phase, flag_extraFDS=flag_extraFDS,flag_box=flag_box, flag_debug=flag_debug, flag_onecell=flag_onecell)
+    
 
     return mesg
 
@@ -1476,7 +1483,8 @@ def run_dao_noLoading(inputConfig, FireName, dxy, dz, time, root_postproc,dir_3D
 if __name__ == '__main__':
 #############################
 
-    if False: 
+    if True: 
+
         flag_debug = False
         nx=None
         nz=None
@@ -1501,7 +1509,7 @@ if __name__ == '__main__':
         
         ##--
         ## input param 
-        if True:
+        if False:
             FireName = 'fdsExample_multiproc'
             dxy = 0.04 
             dz  = 0.04
@@ -1570,9 +1578,27 @@ if __name__ == '__main__':
             flag_box = False
             flag_onecell = False
 
+        ##--
+        if True: 
+            FireName = 'fds_burner_test'
+            dxy = 0.1
+            dz  = 0.03333333333333333
+            time= 0
+            #
+            root_postproc = os.getcwd()+'/Postproc/'
+            dir_3DFS      = os.getcwd()+'/Postproc/3DFire/'
+            dir_out       = os.getcwd()+'/Postproc/DART_maket/simulations/'
+            #
+            fv_thresholds = [.1,  None]
+            T_ambient     = 293.15
+            flag_extraFDS = False
+            flag_box = False
+            flag_onecell = False
+            curtainLoc = None
+            flag_debug = False
     else: 
         parser = argparse.ArgumentParser(description='set dart simulation using DAO.')
-        parser.add_argument('-name','--firename', help='simulation name',      required=True)
+        parser.add_a652629rgument('-name','--firename', help='simulation name',      required=True)
         parser.add_argument('-dxy','--dxy'      , help='horizontal resolution',required=True)
         parser.add_argument('-dz','--dz'        , help='vertial resolution',   required=True)
         parser.add_argument('-t','--time'       , help='simulation time',      required=True)
@@ -1607,8 +1633,14 @@ if __name__ == '__main__':
 
     inputConfig =importlib.machinery.SourceFileLoader('input_params_'+FireName,os.getcwd()+'/input_config/input_params_'+FireName+'.py').load_module()
 
+    #load firescene
+    loadedData = myPickle.decompress(dir_3DFS+ '3DfS_t_{:04d}_{:02d}.pickle.pbz2'.format( \
+                                                                      *np.array(math.modf(round(time,2))*np.array([100,1]),dtype=int)[::-1] ) )
+
     flag_run_phase = True
-    mesg = run_dao(inputConfig, FireName, dxy, dz, time, root_postproc,dir_3DFS, dir_out, fv_thresholds, T_ambient, curtainLoc, flag_extraFDS, flag_box, flag_run_phase, flag_debug, flag_onecell=flag_onecell)
+    #mesg = run_dao(inputConfig, FireName, dxy, dz, time, root_postproc,dir_3DFS, dir_out, fv_thresholds, T_ambient, curtainLoc, flag_extraFDS, flag_box, flag_run_phase, flag_debug, flag_onecell=flag_onecell)
+
+    mesg = run_dao_noLoading(inputConfig, FireName, dxy, dz, time, root_postproc,dir_3DFS, dir_out, fv_thresholds, T_ambient, curtainLoc, flag_extraFDS, flag_box, loadedData, flag_run_phase, flag_debug=flag_debug, flag_onecell=flag_onecell)
 
     print(mesg)
     '''
